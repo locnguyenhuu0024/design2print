@@ -1,0 +1,7 @@
+# Windows Explorer metadata
+Thumbs.db
+Desktop.ini
+
+# Regenerable print jobs stay local by default.
+/projects/*/04-print/*
+!/projects/*/04-print/.gitkeep
